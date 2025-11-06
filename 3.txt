@@ -1,0 +1,292 @@
+import requests
+
+url = "https://rogiani.com/checkout"
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'Accept': "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'sec-ch-ua-mobile': "?1",
+  'sec-ch-ua-platform': "\"Android\"",
+  'upgrade-insecure-requests': "1",
+  'sec-fetch-site': "same-origin",
+  'sec-fetch-mode': "navigate",
+  'sec-fetch-user': "?1",
+  'sec-fetch-dest': "document",
+  'referer': "https://rogiani.com/cart.php",
+  'accept-language': "en-GB,en-US;q=0.9,en;q=0.8",
+  'Cookie': "SF-CSRF-TOKEN=ea717c36-0d44-4444-91fb-47fe6b637546; fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; __cf_bm=dPqG1n08cGP.vZcIcqjIFYu1WOrbF73cWmkZGdm5U9E-1762421807-1.0.1.1-cEmfoqR.Pt_nhxfdX6DpeR7iA89A5Cf5mImJ8TJnAdTVyJWQgDBj9tWZvFlTJikfueRBCLYaHd2WUl5KmGQK31iF0Ogf21T2ezGgP.H.mrQ; XSRF-TOKEN=7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f; STORE_VISITOR=1; __kla_id=eyJjaWQiOiJNVFZqT1dNMFptWXRNRGMxTWkwMFpqazBMV0l4TUdJdE1EQmhORGt3T1dRMk5UWTMifQ==; _fbp=fb.1.1762421817428.947237392280356492; Shopper-Pref=A9BA21685B4AA4D90E37B3A940FABA2DB9366BFF-1763026696046-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D"
+}
+
+response = requests.get(url, headers=headers)
+
+print(response.text)
+
+
+
+
+
+response
+
+
+HTTP/2 200
+date: Thu, 06 Nov 2025 09:38:21 GMT
+content-type: text/html; charset=UTF-8
+content-encoding: br
+vary: Accept-Encoding
+vary: Accept, Accept-Encoding
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+set-cookie: fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; Expires=Sat, 06 Nov 2027 09:38:21 GMT; Path=/; Secure; SameSite=None
+set-cookie: athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; Expires=Thu, 06 Nov 2025 10:08:21 GMT; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: Shopper-Pref=AE5B873A2F7DA62E443B14189B5A97EACE4C189C-1763026701535-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D; Expires=Thu, 13 Nov 2025 09:38:21 GMT; Path=/; Secure; HttpOnly
+set-cookie: SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; Expires=Thu, 13 Nov 2025 09:38:21 GMT; Path=/; Secure; HttpOnly; SameSite=None
+link: <https://static.klaviyo.com/onsite/js/Jrdrmy/klaviyo.js?company_id=Jrdrmy>; rel=preload; as=script
+link: <https://cdn11.bigcommerce.com/s-21357/stencil/23fc4570-3336-013c-3042-168adeb0765a/e/d1e9e000-e195-013d-ae60-2624745b89da/css/optimized-checkout-8c267fd0-81fc-013e-0bc1-3eeca92c7e96.css>; rel=preload; as=style, <https://fonts.googleapis.com/css?family=Montserrat:700,500,400%7CKarla:400&display=swap>; rel=preload; as=style
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+pragma: no-cache
+x-frame-options: SAMEORIGIN
+x-request-id: 8c82460f9025fc053a2b81eb7e233fd5
+strict-transport-security: max-age=0
+cf-cache-status: DYNAMIC
+report-to: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=MYOgSXnqg%2FDtae6ieTeZf%2BsmkTxymthXwz9l%2BDjsgHUze5Oc8C82DzGq9zzXW5DtJAobw9wUjTX6%2BXKDJwgx4T%2FGMaC0ic%2BamGI5o4xv2yRJxkpMvPpey4nbQ3du"}],"group":"cf-nel","max_age":604800}
+nel: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+bc-ray: 1
+server: cloudflare
+cf-ray: 99a39e108e01517e-JNB
+alt-svc: h3=":443"; ma=86400
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkout - Rogiani Inc</title>
+    <meta name="keywords" content="Custom-made fitness wear, couture activewear, Italian design, durable performance materials, personalized fit, adaptive clothing, mix sizes, transformational photo shoots, Los Angeles made, yoga leggings, fitness tights, custom sports bra, high-waisted leggings, bootleg pants, Buti yoga shorts, sexy gym clothes, fitness competition outfits, made in USA, luxury fitness apparel, high-end activewear, bespoke clothing, sexy dresses, sexy shorts, custom-made sexy shorts, petite pants, tall pants, breast cancer bras, Jennifer Nicole Lee."><meta name="description" content="ROGIANI offers custom-made dresses, fitness, yoga and pilates couture. Celebrating individuality with comfortable, durable, and stylish clothing. Esplore their collections at rogiani.com"><meta name='platform' content='bigcommerce.stencil' />
+    
+
+    <link href="https://cdn11.bigcommerce.com/s-21357/product_images/favicon.ico" rel="shortcut icon">
+    
+<base href="/" target="_top">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <link href="https://cdn11.bigcommerce.com/shared/css/open_sans-d6a25005e2cc4260148ad7d363953fc5f6ba209a.css" rel="stylesheet" type="text/css">
+
+
+                        <link href="https://microapps.bigcommerce.com/checkout-js/checkout-2a928fdf.css" integrity="sha256-N4sfpQ5JFJ5Nbb76VAxJuy8ZfugnIm/BguT4wNBLC84= sha384-xlOo0Wx1yJVXV5ql9T5rko3qiJc3I2Xms0VE9LCLyvE+Ms9exFO4mDZ0GYqyioK1 sha512-Lq4wTln30sFmExIbTHdrxE/5dzd7Tx8pLfL653hqhjo1WeaVC1EvzDNpYyj3UbfzbCnplG6HJ3vCyWmeFkEN2w==" crossorigin="anonymous" rel="stylesheet" type="text/css">
+            
+<!-- Start Tracking Code for analytics_facebook -->
+
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('set', 'autoConfig', 'false', '770598593661628');
+fbq('dataProcessingOptions', ['LDU'], 0, 0);
+fbq('init', '770598593661628', {"external_id":"8cd1e1d8-231a-45c2-ac94-470ef475c7f9"});
+fbq('set', 'agent', 'bigcommerce', '770598593661628');
+
+function trackEvents() {
+    var pathName = window.location.pathname;
+
+    fbq('track', 'PageView', {}, "");
+
+    // Search events start -- only fire if the shopper lands on the /search.php page
+    if (pathName.indexOf('/search.php') === 0 && getUrlParameter('search_query')) {
+        fbq('track', 'Search', {
+            content_type: 'product_group',
+            content_ids: [],
+            search_string: getUrlParameter('search_query')
+        });
+    }
+    // Search events end
+
+    // Wishlist events start -- only fire if the shopper attempts to add an item to their wishlist
+    if (pathName.indexOf('/wishlist.php') === 0 && getUrlParameter('added_product_id')) {
+        fbq('track', 'AddToWishlist', {
+            content_type: 'product_group',
+            content_ids: []
+        });
+    }
+    // Wishlist events end
+
+    // Lead events start -- only fire if the shopper subscribes to newsletter
+    if (pathName.indexOf('/subscribe.php') === 0 && getUrlParameter('result') === 'success') {
+        fbq('track', 'Lead', {});
+    }
+    // Lead events end
+
+    // Registration events start -- only fire if the shopper registers an account
+    if (pathName.indexOf('/login.php') === 0 && getUrlParameter('action') === 'account_created') {
+        fbq('track', 'CompleteRegistration', {}, "");
+    }
+    // Registration events end
+
+    // Checkout events start
+    
+    fbq('track', 'InitiateCheckout', {"contents":[{"id":"0","item_price":5,"quantity":1}],"content_ids":["0"],"currency":"USD","value":5,"num_items":1}, {"eventID":"store-7-prd-us-central1-205329485985"});
+    // Checkout events end
+
+    function getUrlParameter(name) {
+        var cleanName = name.replace(/[\[]/, '\[').replace(/[\]]/, '\]');
+        var regex = new RegExp('[\?&]' + cleanName + '=([^&#]*)');
+        var results = regex.exec(window.location.search);
+        return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+    }
+}
+
+if (window.addEventListener) {
+    window.addEventListener("load", trackEvents, false)
+}
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="null" src="https://www.facebook.com/tr?id=770598593661628&ev=PageView&noscript=1&a=plbigcommerce1.2&eid="/></noscript>
+
+<!-- End Tracking Code for analytics_facebook -->
+
+<!-- Start Tracking Code for analytics_siteverification -->
+
+<meta name="google-site-verification" content="VWBfOWY6OCJgxUGHwvNUo6-mA1Gx-09yR_0uRTHFjxM" />
+
+<!-- End Tracking Code for analytics_siteverification -->
+
+
+<script type="text/javascript">
+var BCData = {};
+</script>
+
+
+
+<link data-stencil-stylesheet href="https://cdn11.bigcommerce.com/s-21357/stencil/23fc4570-3336-013c-3042-168adeb0765a/e/d1e9e000-e195-013d-ae60-2624745b89da/css/optimized-checkout-8c267fd0-81fc-013e-0bc1-3eeca92c7e96.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Montserrat:700,500,400%7CKarla:400&display=swap" rel="stylesheet">
+
+<script type="text/javascript">
+    window.language = {"locale":"en","locales":{},"translations":{}};
+</script>
+
+<script src="https://analytics.ahrefs.com/analytics.js" data-key="l1YErrYmvlj7yLJL6ZOjvQ" async nonce=""></script>
+
+
+</head>
+<body>
+    <header class="checkoutHeader optimizedCheckout-header">
+    <div class="checkoutHeader-content">
+        <h1 class="is-srOnly">Checkout</h1>
+        <h2 class="checkoutHeader-heading">
+            <a class="checkoutHeader-link" href="https://rogiani.com/">
+                    <img alt="Rogiani Inc" class="checkoutHeader-logo" id="logoImage" src="https://cdn11.bigcommerce.com/s-21357/product_images/rogiani-logo-092020_1623349487__60840.png"/>
+            </a>
+        </h2>
+        <a href="/" class="text-center">(continue shopping)</a>
+    </div>
+</header>
+
+            <script>
+            window.checkoutVariantIdentificationToken = 'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3JvZ2lhbmkuY29tIiwiaWF0IjoxNzYyNDIxOTAxLCJkb21haW4iOnsiY2FydElkIjoiMzNkYjVkYmEtZTQ5MC00NTdiLTgxMTQtNTg4MjRkMDFkZmVjIiwiY2hlY2tvdXRWYXJpYW50Ijoib3B0aW1pemVkX29uZV9wYWdlX2NoZWNrb3V0In19.Ve4qTfhcjO8N3oCMx2IFI1ZiobG3U1aILICn7yWM6FI';
+        </script>
+    
+            <script>
+            document.body.style.display = 'none';
+        </script>
+
+        <div id="checkout-app"></div>
+
+                                    <script src="https://microapps.bigcommerce.com/checkout-js/loader-1.699.2.js" integrity="sha256-vd5HEPdHcwNDF9PfkAUS9Ae5SW+UJjJC/BvZMlxbNtk= sha384-NhGN01RLldXktl7jItkJRvpPF3pYpmFFKRWX8s4s4DNT+SFXOGY4WebTZ0cP5E46 sha512-8wjGawECXTKFwni14N6UKi/JKXw2tfJtBYF5q3rO58S35G8Xr3EOBBtUfswQDGCzxTB7sO4z18tyx97GTTX0qQ==" crossorigin="anonymous"></script>
+                    
+        <script>
+            
+            checkoutLoader.loadFiles({
+                publicPath: 'https://microapps.bigcommerce.com/checkout-js',
+                isIntegrityHashExperimentEnabled: true,
+                isCspNonceExperimentEnabled: true,
+            })
+                .then(function(app) {
+                    document.body.style.display = '';
+
+                                            app.renderCheckout({
+                            checkoutId: '33db5dba-e490-457b-8114-58824d01dfec',
+                            containerId: 'checkout-app',
+                            initialState: null,
+                            sentryConfig: {"release":"checkout-js@1.699.2","whitelistUrls":["https:\/\/microapps.bigcommerce.com\/checkout-js"],"dsn":"https:\/\/418e8e81a209403e9c8740c4fdbff5a6@sentry.io\/1542560","environment":"production","normalizeDepth":5,"tags":{"environment":"production","tier":2},"userId":"204629-0"},
+                            
+                        });
+                                    });
+        </script>
+    
+
+<script >
+    async function triggerCheckoutEvent() {
+        try {
+            const checkoutId = "33db5dba-e490-457b-8114-58824d01dfec";
+
+            if (!checkoutId) return;
+
+            await fetch(
+                `/api/storefront/checkouts/${checkoutId}/event`,
+                {
+                    method: "POST",
+                    headers: {"Content-Type": "application/json"},
+                    body: JSON.stringify({ event: "checkout_started" }),
+                    credentials: "include"
+                }
+            );
+        } catch (err) {
+            console.error("Failed to trigger checkout event:", err);
+        }
+    }
+
+    if (document.prerendering) {
+        document.addEventListener("prerenderingchange", () => {
+            triggerCheckoutEvent();
+        }, { once: true });
+    }
+</script>
+
+
+<script type="text/javascript" src="https://cdn11.bigcommerce.com/shared/js/csrf-protection-header-5eeddd5de78d98d146ef4fd71b2aedce4161903e.js"></script>
+<script type="text/javascript" src="https://cdn11.bigcommerce.com/shared/js/csrf-protection-header-5eeddd5de78d98d146ef4fd71b2aedce4161903e.js" defer></script>
+
+
+
+<script>
+  // THIS SCRIPT LOCATED IN CHECKOUT.HTML
+  console.log('123');
+  var discountCode;
+  var kindnessMessage = document.createElement("span");
+  kindnessMessage.classList.add('kindnessMessage');
+  var kindnessMessageText = document.createTextNode('Please note, due to high volume some carriers are experiencing delays. Depending on your location, it may take 5-10 business days for your order to be delivered.');
+  kindnessMessage.appendChild(kindnessMessageText);
+  
+    var element = document.querySelector('[data-test="cart-coupon"] .optimizedCheckout-contentPrimary');
+    element.appendChild(kindnessMessage);
+
+  // var extraShippingMessage = '<div class="extraShippingMessage"><p>Please note, due to high volume some carriers are experiencing delays. Depending on your location, it may take 5-10 business days for your order to be delivered.</p></div>'
+  var repeater = setInterval(function(){ 
+    var discountCode = document.querySelector('span.cart-priceItem-postFix.optimizedCheckout-contentSecondary').innerText;
+    console.log(discountCode);
+    console.log('+'); 
+    // if(shippingMethodHeading){
+    //   // console.log('shipping method heading exists');
+    //   if(document.querySelector('.extraShippingMessage')){
+    //     // console.log('extra shipping message is present')
+    //   } else {
+    //     // console.log('extra shipping message is NOT present')
+    //     // document.querySelector('#checkout-shipping-options .optimizedCheckout-headingSecondary').innerHTML = shippingMethodHeading.innerHTML + extraShippingMessage;
+    //     var element = document.querySelector('#checkout-shipping-options .form-body');
+    //     element.appendChild(extraShippingMessage);
+    //   }
+    // } else {
+    //   //console.log('shipping method heading does NOT exist');
+    // }
+  },1000)
+  // function clearRepeater(){
+  //     clearInterval(repeater);
+  // }
+</script>
+
+<script type="text/javascript" src="https://cdn11.bigcommerce.com/shared/js/csrf-protection-header-5eeddd5de78d98d146ef4fd71b2aedce4161903e.js"></script>
+<script type="text/javascript" src="https://cdn11.bigcommerce.com/shared/js/csrf-protection-header-5eeddd5de78d98d146ef4fd71b2aedce4161903e.js" defer></script>
+<script src="https://static.klaviyo.com/onsite/js/Jrdrmy/klaviyo.js?company_id=Jrdrmy" async nonce=""></script>
+
+
+</body>
+</html>

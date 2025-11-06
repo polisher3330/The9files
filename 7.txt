@@ -1,0 +1,64 @@
+import requests
+import json
+
+url = "https://rogiani.com/internalapi/v1/checkout/order"
+
+payload = {
+  "cartId": "33db5dba-e490-457b-8114-58824d01dfec",
+  "customerMessage": ""
+}
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'Accept': "application/json, text/plain, */*",
+  'Content-Type': "application/json",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'x-xsrf-token': "7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f",
+  'sec-ch-ua-mobile': "?1",
+  'x-sf-csrf-token': "ea717c36-0d44-4444-91fb-47fe6b637546",
+  'x-checkout-sdk-version': "1.827.0",
+  'x-checkout-variant': "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL3JvZ2lhbmkuY29tIiwiaWF0IjoxNzYyNDIxOTAxLCJkb21haW4iOnsiY2FydElkIjoiMzNkYjVkYmEtZTQ5MC00NTdiLTgxMTQtNTg4MjRkMDFkZmVjIiwiY2hlY2tvdXRWYXJpYW50Ijoib3B0aW1pemVkX29uZV9wYWdlX2NoZWNrb3V0In19.Ve4qTfhcjO8N3oCMx2IFI1ZiobG3U1aILICn7yWM6FI",
+  'sec-ch-ua-platform': "\"Android\"",
+  'origin': "https://rogiani.com",
+  'sec-fetch-site': "same-origin",
+  'sec-fetch-mode': "cors",
+  'sec-fetch-dest': "empty",
+  'referer': "https://rogiani.com/checkout",
+  'accept-language': "en-GB,en-US;q=0.9,en;q=0.8",
+  'Cookie': "SF-CSRF-TOKEN=ea717c36-0d44-4444-91fb-47fe6b637546; fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; __cf_bm=dPqG1n08cGP.vZcIcqjIFYu1WOrbF73cWmkZGdm5U9E-1762421807-1.0.1.1-cEmfoqR.Pt_nhxfdX6DpeR7iA89A5Cf5mImJ8TJnAdTVyJWQgDBj9tWZvFlTJikfueRBCLYaHd2WUl5KmGQK31iF0Ogf21T2ezGgP.H.mrQ; XSRF-TOKEN=7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f; STORE_VISITOR=1; __kla_id=eyJjaWQiOiJNVFZqT1dNMFptWXRNRGMxTWkwMFpqazBMV0l4TUdJdE1EQmhORGt3T1dRMk5UWTMifQ==; _fbp=fb.1.1762421817428.947237392280356492; language=en_US; ledgerCurrency=USD; apay-session-set=oYAAynaeZVCmr%2Fo8kTO8M1e08KCD24paF6kIis2C9R6U7mnFpamuJGiNxOcq9Sc%3D; Shopper-Pref=2CA321F650D1E9314C09DCFDA9A8735C3F279ED2-1763026779558-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D"
+}
+
+response = requests.post(url, data=json.dumps(payload), headers=headers)
+
+print(response.text)
+
+
+
+response
+
+
+
+HTTP/2 201
+date: Thu, 06 Nov 2025 09:39:40 GMT
+content-type: application/json
+cf-ray: 99a39ffe9c22517e-JNB
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+set-cookie: fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; Expires=Sat, 06 Nov 2027 09:39:40 GMT; Path=/; Secure; SameSite=None
+set-cookie: athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; Expires=Thu, 06 Nov 2025 10:09:40 GMT; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: Shopper-Pref=0A106C7B80A99615183F505992A133E4BBD8441E-1763026780790-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D; Expires=Thu, 13 Nov 2025 09:39:40 GMT; Path=/; Secure; HttpOnly
+set-cookie: SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; Expires=Thu, 13 Nov 2025 09:39:40 GMT; Path=/; Secure; HttpOnly; SameSite=None
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+pragma: no-cache
+token: JWT eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjI0MjU1ODAsIm5iZiI6MTc2MjQyMTk4MCwiaXNzIjoicGF5bWVudHMuYmlnY29tbWVyY2UuY29tIiwic3ViIjoyMDQ2MjksImp0aSI6ImU1MmE2ZjRiLWMxYzYtNGY0ZC1hNzk0LWRhYTVmNjkxZTlkMyIsImlhdCI6MTc2MjQyMTk4MCwiZGF0YSI6eyJzdG9yZV9pZCI6IjIwNDYyOSIsIm9yZGVyX2lkIjoiMjc4MTYiLCJhbW91bnQiOjUwMCwiY3VycmVuY3kiOiJVU0QiLCJzdG9yZV91cmwiOiJodHRwczovL3JvZ2lhbmkuY29tIiwiZm9ybV9pZCI6InVua25vd24iLCJwYXltZW50X2NvbnRleHQiOiJjaGVja291dCIsInBheW1lbnRfdHlwZSI6ImVjb21tZXJjZSJ9fQ.pFbTjK7haFGoub1tC-B8iEMVGjIF_Zrl-i4DwxF5V58
+x-request-id: ca8fc0123a7f71339f6ca0c3e9ff7154
+strict-transport-security: max-age=0
+cf-cache-status: DYNAMIC
+report-to: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=DX3uNa56Vc3Wh1Oh7eVgpet2OuZgFsaD0cWN8J0pdPVYItmm1g%2FxsVHBY5nOWCW48gORvzqtnTodvfdP3N%2F25TQuWlxyfeczdCcHMjmC%2B4yib9fOaPM8Mt0FyUPK"}],"group":"cf-nel","max_age":604800}
+nel: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+bc-ray: 1
+server: cloudflare
+alt-svc: h3=":443"; ma=86400
+
+{"data":{"order":{"orderId":27816,"token":"c2307c0d53276968ecd9b9f2a12cd658","payment":{"id":"","gateway":null,"status":"PAYMENT_STATUS_INITIALIZE","helpText":null},"socialData":[],"status":"ORDER_STATUS_INCOMPLETE","customerCreated":false,"hasDigitalItems":false,"isDownloadable":false,"isComplete":false,"callbackUrl":"https://internalapi-204629.mybigcommerce.com/internalapi/v1/checkout/order/27816/payment","customerCanBeCreated":true,"id":27816,"items":[{"id":0,"type":"ItemGiftCertificateEntity","name":"$5.00 Gift Certificate","imageUrl":"","quantity":1,"amount":5,"discount":0,"amountAfterDiscount":5,"tax":0,"attributes":[],"integerAmount":500,"integerDiscount":0,"integerAmountAfterDiscount":500,"integerTax":0}],"currency":"USD","subtotal":{"amount":5,"integerAmount":500},"coupon":{"discountedAmount":0,"coupons":[]},"discount":{"amount":0,"integerAmount":0},"discountNotifications":[],"giftCertificate":{"totalDiscountedAmount":0,"appliedGiftCertificates":[{"code":"2QJ-4D2-ZHE-GP4","discountedAmount":null,"remainingBalance":null,"giftCertificate":{"balance":"5.0000","code":"2QJ-4D2-ZHE-GP4","purchaseDate":"2025-11-06T09:39:40+0000"}}]},"shipping":{"amount":0,"integerAmount":0,"amountBeforeDiscount":0,"integerAmountBeforeDiscount":0,"required":false},"storeCredit":{"amount":0},"taxSubtotal":{"amount":0,"integerAmount":0},"taxes":[{"name":"Sales Tax","amount":0}],"taxTotal":{"amount":0,"integerAmount":0},"handling":{"amount":0,"integerAmount":0},"grandTotal":{"amount":5,"integerAmount":500}}},"meta":{"deviceFingerprint":null}}

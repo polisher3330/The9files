@@ -1,0 +1,56 @@
+import requests
+
+url = "https://rogiani.com/api/storefront/checkout/33db5dba-e490-457b-8114-58824d01dfec?include=cart.lineItems.physicalItems.options%2Ccart.lineItems.digitalItems.options%2Ccustomer%2Ccustomer.customerGroup%2Cpayments%2Cpromotions.banners%2Ccart.lineItems.physicalItems.categoryNames%2Ccart.lineItems.digitalItems.categoryNames"
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'Accept': "application/vnd.bc.v1+json",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'x-xsrf-token': "7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f",
+  'sec-ch-ua-mobile': "?1",
+  'x-sf-csrf-token': "ea717c36-0d44-4444-91fb-47fe6b637546",
+  'x-checkout-sdk-version': "1.827.0",
+  'sec-ch-ua-platform': "\"Android\"",
+  'sec-fetch-site': "same-origin",
+  'sec-fetch-mode': "cors",
+  'sec-fetch-dest': "empty",
+  'referer': "https://rogiani.com/checkout",
+  'accept-language': "en-GB,en-US;q=0.9,en;q=0.8",
+  'Cookie': "SF-CSRF-TOKEN=ea717c36-0d44-4444-91fb-47fe6b637546; fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; __cf_bm=dPqG1n08cGP.vZcIcqjIFYu1WOrbF73cWmkZGdm5U9E-1762421807-1.0.1.1-cEmfoqR.Pt_nhxfdX6DpeR7iA89A5Cf5mImJ8TJnAdTVyJWQgDBj9tWZvFlTJikfueRBCLYaHd2WUl5KmGQK31iF0Ogf21T2ezGgP.H.mrQ; XSRF-TOKEN=7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f; STORE_VISITOR=1; __kla_id=eyJjaWQiOiJNVFZqT1dNMFptWXRNRGMxTWkwMFpqazBMV0l4TUdJdE1EQmhORGt3T1dRMk5UWTMifQ==; _fbp=fb.1.1762421817428.947237392280356492; Shopper-Pref=A0A93F9375919F22ED6964B5E43D2A6ABD87F921-1763026707360-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D"
+}
+
+response = requests.get(url, headers=headers)
+
+print(response.text)
+
+
+
+
+response
+
+
+
+HTTP/2 200
+date: Thu, 06 Nov 2025 09:38:28 GMT
+content-type: application/json
+content-encoding: br
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+set-cookie: fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; Expires=Sat, 06 Nov 2027 09:38:27 GMT; Path=/; Secure; SameSite=None
+set-cookie: athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; Expires=Thu, 06 Nov 2025 10:08:27 GMT; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: Shopper-Pref=B9C24FD7D48B51A26ECEEB27586944A15931B4DA-1763026708182-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D; Expires=Thu, 13 Nov 2025 09:38:28 GMT; Path=/; Secure; HttpOnly
+set-cookie: SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; Expires=Thu, 13 Nov 2025 09:38:28 GMT; Path=/; Secure; HttpOnly; SameSite=None
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+pragma: no-cache
+x-request-id: 347b7d1774e3133e1952bf98a0776cd8
+strict-transport-security: max-age=0
+cf-cache-status: DYNAMIC
+report-to: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=4Ui0xgA%2Bx3ry%2Fu%2FTQxoYzN8UJUELJBEiCUrJzjah6AieVlM0qailnWt6jSev1GwfBKhzK9Jki7qKXW8iL8y8qn%2BF2KC%2B3cS4wvmTi%2BquspCFqFMgpz3hF%2FyoMURj"}],"group":"cf-nel","max_age":604800}
+nel: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+bc-ray: 1
+server: cloudflare
+cf-ray: 99a39e3bcafe517e-JNB
+alt-svc: h3=":443"; ma=86400
+
+{"id":"33db5dba-e490-457b-8114-58824d01dfec","cart":{"id":"33db5dba-e490-457b-8114-58824d01dfec","customerId":0,"email":"","currency":{"name":"Default Currency","code":"USD","symbol":"$","decimalPlaces":2},"isTaxIncluded":false,"baseAmount":5,"discountAmount":0,"cartAmount":5,"coupons":[],"discounts":[{"id":"98301c97-16b9-4220-ae68-6ee772f1e3ab","discountedAmount":0}],"lineItems":{"physicalItems":[],"digitalItems":[],"giftCertificates":[{"id":"98301c97-16b9-4220-ae68-6ee772f1e3ab","name":"$5.00 Gift Certificate","theme":"General","amount":5,"taxable":false,"sender":{"name":"Pola","email":"amkush068@gmail.com"},"recipient":{"name":"Pola","email":"amkush068@gmail.com"},"message":"","type":"giftCertificate"}],"customItems":[]},"createdTime":"2025-11-06T09:38:13+00:00","updatedTime":"2025-11-06T09:38:13+00:00","locale":"en","version":1},"billingAddress":{},"consignments":[],"orderId":null,"shippingCostTotal":0,"shippingCostBeforeDiscount":0,"handlingCostTotal":0,"taxTotal":0,"giftWrappingCostTotal":0,"coupons":[],"taxes":[{"name":"Sales Tax","amount":0}],"subtotal":5,"grandTotal":5,"outstandingBalance":5,"isStoreCreditApplied":true,"shouldExecuteSpamCheck":false,"giftCertificates":[],"createdTime":"2025-11-06T09:38:13+00:00","updatedTime":"2025-11-06T09:38:13+00:00","customerMessage":"","channelId":1,"version":1,"comparisonShippingCost":0,"fees":[],"customer":{"id":0,"isGuest":true,"email":"","firstName":"","lastName":"","fullName":"","addresses":[],"storeCredit":0,"shouldEncourageSignIn":false,"customerGroup":{"id":4,"name":"  Retail"}},"promotions":[],"payments":[{}]}

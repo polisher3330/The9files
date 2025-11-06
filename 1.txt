@@ -1,0 +1,73 @@
+import requests
+
+url = "https://rogiani.com/giftcertificates.php?action=do_purchase"
+
+payload = {
+  'from_name': "Pola",
+  'from_email': "amkush068@gmail.com",
+  'to_name': "Pola",
+  'to_email': "amkush068@gmail.com",
+  'selected_amount': "5",
+  'agree': "on",
+  'agree2': "on",
+  'message': "",
+  'certificate_theme': "General.html",
+  'authenticity_token': "7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f",
+  'sf_authenticity_token': "ea717c36-0d44-4444-91fb-47fe6b637546"
+}
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'Accept': "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+  'cache-control': "max-age=0",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'sec-ch-ua-mobile': "?1",
+  'sec-ch-ua-platform': "\"Android\"",
+  'upgrade-insecure-requests': "1",
+  'origin': "https://rogiani.com",
+  'sec-fetch-site': "same-origin",
+  'sec-fetch-mode': "navigate",
+  'sec-fetch-user': "?1",
+  'sec-fetch-dest': "document",
+  'referer': "https://rogiani.com/giftcertificates.php",
+  'accept-language': "en-GB,en-US;q=0.9,en;q=0.8",
+  'Cookie': "SF-CSRF-TOKEN=ea717c36-0d44-4444-91fb-47fe6b637546; fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; __cf_bm=dPqG1n08cGP.vZcIcqjIFYu1WOrbF73cWmkZGdm5U9E-1762421807-1.0.1.1-cEmfoqR.Pt_nhxfdX6DpeR7iA89A5Cf5mImJ8TJnAdTVyJWQgDBj9tWZvFlTJikfueRBCLYaHd2WUl5KmGQK31iF0Ogf21T2ezGgP.H.mrQ; XSRF-TOKEN=7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f; STORE_VISITOR=1; __kla_id=eyJjaWQiOiJNVFZqT1dNMFptWXRNRGMxTWkwMFpqazBMV0l4TUdJdE1EQmhORGt3T1dRMk5UWTMifQ==; _fbp=fb.1.1762421817428.947237392280356492; Shopper-Pref=B413E38AE7C85F642D86619E883DA92214039E25-1763026640474-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D"
+}
+
+response = requests.post(url, data=payload, headers=headers)
+
+print(response.text)
+
+
+
+
+
+
+
+response
+
+
+HTTP/2 302
+date: Thu, 06 Nov 2025 09:38:14 GMT
+content-type: text/html; charset=UTF-8
+cf-ray: 99a39de0ed91517e-JNB
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+set-cookie: fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; Expires=Sat, 06 Nov 2027 09:38:13 GMT; Path=/; Secure; SameSite=None
+set-cookie: athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; Expires=Thu, 06 Nov 2025 10:08:13 GMT; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: SF-CSRF-TOKEN=ea717c36-0d44-4444-91fb-47fe6b637546; Path=/; Secure; SameSite=Strict
+set-cookie: Shopper-Pref=7992F96148A7AB32C05B747E99E477AD05D66B12-1763026693870-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D; Expires=Thu, 13 Nov 2025 09:38:13 GMT; Path=/; Secure; HttpOnly
+set-cookie: SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; Expires=Thu, 13 Nov 2025 09:38:13 GMT; Path=/; Secure; HttpOnly; SameSite=None
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+pragma: no-cache
+location: /cart.php
+x-request-id: 86f7b2a5133d81b5bf7d49bd7642669e
+strict-transport-security: max-age=0
+cf-cache-status: DYNAMIC
+report-to: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=2XOBD04PyEphLjP2BtIAM2MNs79fi5ocHKevC%2BcpcjiGrW75kAGD85qkvRVQeS%2B7yjE1zCwHqyG1M4Q5fSmzGYALWFITTyq9yoiYYD7njI4nbqvHGd0RaF2BTOoL"}],"group":"cf-nel","max_age":604800}
+nel: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+bc-ray: 1
+server: cloudflare
+alt-svc: h3=":443"; ma=86400
+

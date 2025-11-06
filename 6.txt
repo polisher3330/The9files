@@ -1,0 +1,57 @@
+import requests
+
+url = "https://rogiani.com/api/storefront/payments/braintreepaypal?cartId=33db5dba-e490-457b-8114-58824d01dfec"
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'Accept': "application/vnd.bc.v1+json",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'x-xsrf-token': "7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f",
+  'sec-ch-ua-mobile': "?1",
+  'x-sf-csrf-token': "ea717c36-0d44-4444-91fb-47fe6b637546",
+  'x-checkout-sdk-version': "1.827.0",
+  'x-api-internal': "This API endpoint is for internal use only and may change in the future",
+  'sec-ch-ua-platform': "\"Android\"",
+  'sec-fetch-site': "same-origin",
+  'sec-fetch-mode': "cors",
+  'sec-fetch-dest': "empty",
+  'referer': "https://rogiani.com/checkout",
+  'accept-language': "en-GB,en-US;q=0.9,en;q=0.8",
+  'Cookie': "SF-CSRF-TOKEN=ea717c36-0d44-4444-91fb-47fe6b637546; fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; __cf_bm=dPqG1n08cGP.vZcIcqjIFYu1WOrbF73cWmkZGdm5U9E-1762421807-1.0.1.1-cEmfoqR.Pt_nhxfdX6DpeR7iA89A5Cf5mImJ8TJnAdTVyJWQgDBj9tWZvFlTJikfueRBCLYaHd2WUl5KmGQK31iF0Ogf21T2ezGgP.H.mrQ; XSRF-TOKEN=7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f; STORE_VISITOR=1; __kla_id=eyJjaWQiOiJNVFZqT1dNMFptWXRNRGMxTWkwMFpqazBMV0l4TUdJdE1EQmhORGt3T1dRMk5UWTMifQ==; _fbp=fb.1.1762421817428.947237392280356492; Shopper-Pref=B9C24FD7D48B51A26ECEEB27586944A15931B4DA-1763026708182-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D"
+}
+
+response = requests.get(url, headers=headers)
+
+print(response.text)
+
+
+
+
+response
+
+
+HTTP/2 200
+date: Thu, 06 Nov 2025 09:38:29 GMT
+content-type: application/json
+content-encoding: br
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+set-cookie: fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; Expires=Sat, 06 Nov 2027 09:38:29 GMT; Path=/; Secure; SameSite=None
+set-cookie: athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; Expires=Thu, 06 Nov 2025 10:08:29 GMT; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: Shopper-Pref=30A51B0CD9B82C95EBF09A012AF940E2586173F1-1763026709778-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D; Expires=Thu, 13 Nov 2025 09:38:29 GMT; Path=/; Secure; HttpOnly
+set-cookie: SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; Expires=Thu, 13 Nov 2025 09:38:29 GMT; Path=/; Secure; HttpOnly; SameSite=None
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+pragma: no-cache
+x-session-hash: 99832aab38918ce835d0574a753051ca922d93a7
+x-request-id: 483bad2405b74e9693968ee13f3850bf
+strict-transport-security: max-age=0
+cf-cache-status: DYNAMIC
+report-to: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=hoGyL18ICBkGLW6T6WlE4jxmJFUOh9HislApMZouU4IrHo5mZKI0tBtnWXa7RvVqoOvpl3eVDq6pHGnUXo9crnJTHMZujd3wn3O%2B2pkf37K%2FiVEJJZG8iB3QvG4G"}],"group":"cf-nel","max_age":604800}
+nel: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+bc-ray: 1
+server: cloudflare
+cf-ray: 99a39e459a01517e-JNB
+alt-svc: h3=":443"; ma=86400
+
+{"id":"braintreepaypal","gateway":null,"logoUrl":"","method":"paypal","supportedCards":[],"providesShippingAddress":false,"config":{"displayName":"Braintree (PayPal)","cardCode":true,"helpText":"","enablePaypal":true,"merchantId":"r43r6h94gwszqwhx","is3dsEnabled":null,"testMode":false,"isVisaCheckoutEnabled":false,"requireCustomerCode":false,"isVaultingEnabled":false,"isVaultingCvvEnabled":false,"hasDefaultStoredInstrument":false,"isHostedFormEnabled":true,"logo":null,"showCardHolderName":null},"type":"PAYMENT_TYPE_API","initializationStrategy":{"type":"not_applicable"},"nonce":null,"initializationData":{"isAcceleratedCheckoutEnabled":false,"shouldRunAcceleratedCheckout":false,"isBraintreeAnalyticsV2Enabled":true,"isBraintreeVenmoEnabled":1,"intent":"capture","isComplete":false,"isCreditEnabled":false,"isFastlaneEnabled":true,"paymentButtonStyles":{"cartButtonStyles":{"color":"gold","label":"checkout","height":40},"pdpButtonStyles":{"color":"gold","label":"checkout"},"checkoutTopButtonStyles":{"color":"gold","label":"checkout","height":40}},"enabledLocalPaymentMethods":[],"availableLocalPaymentMethods":[],"isFastlanePrivacySettingEnabled":false,"isFastlaneStylingEnabled":false,"isFastlaneShippingOptionAutoSelectEnabled":true,"paypalBNPLConfiguration":null},"clientToken":"eyJ2ZXJzaW9uIjoyLCJhdXRob3JpemF0aW9uRmluZ2VycHJpbnQiOiJleUowZVhBaU9pSktWMVFpTENKaGJHY2lPaUpGVXpJMU5pSXNJbXRwWkNJNklqSXdNVGd3TkRJMk1UWXRjSEp2WkhWamRHbHZiaUlzSW1semN5STZJbWgwZEhCek9pOHZZWEJwTG1KeVlXbHVkSEpsWldkaGRHVjNZWGt1WTI5dEluMC5leUpsZUhBaU9qRTNOakkxTURjM016WXNJbXAwYVNJNklqWmpPVGN4TjJRNExUaGxZbUl0TkdNNU15MWhNbUZpTFRSaE9EWmtPVEl5TXprNE1pSXNJbk4xWWlJNkluSTBNM0kyYURrMFozZHplbkYzYUhnaUxDSnBjM01pT2lKb2RIUndjem92TDJGd2FTNWljbUZwYm5SeVpXVm5ZWFJsZDJGNUxtTnZiU0lzSW0xbGNtTm9ZVzUwSWpwN0luQjFZbXhwWTE5cFpDSTZJbkkwTTNJMmFEazBaM2R6ZW5GM2FIZ2lMQ0oyWlhKcFpubGZZMkZ5WkY5aWVWOWtaV1poZFd4MElqcG1ZV3h6WlN3aWRtVnlhV1o1WDNkaGJHeGxkRjlpZVY5a1pXWmhkV3gwSWpwbVlXeHpaWDBzSW5KcFoyaDBjeUk2V3lKdFlXNWhaMlZmZG1GMWJIUWlYU3dpWVhWa0lqcGJJbkp2WjJsaGJta3VZMjl0SWwwc0luTmpiM0JsSWpwYklrSnlZV2x1ZEhKbFpUcFdZWFZzZENJc0lrSnlZV2x1ZEhKbFpUcERiR2xsYm5SVFJFc2lYU3dpYjNCMGFXOXVjeUk2ZXlKdFpYSmphR0Z1ZEY5aFkyTnZkVzUwWDJsa0lqb2lVbTluYVdGdWFVbHVZMTlwYm5OMFlXNTBJaXdpY0dGNWNHRnNYMk5zYVdWdWRGOXBaQ0k2SWtGVFVsbGpkMDlNVW0xS01UYzFlVUU1WjB0VU0yMDJaREp4TVZOT1REVjFVWGhZUVRZME5WWXRkMFJNZGxOTU9WQmZSMU4zYzBkcU1XaE5PRlJETlZkTE5HOHhjVVpmZDBWSFYxSnphWGs1SW4xOS5KMl9KNlFkMXAwemRJQ2lPb2lxVmFPYmRLM01LcnFUTlVmTnloRVRJdTlPdTM3S2RqMWF5SW03TW1pbGI5NjlIVG15X05fdU5BbGJwYzBiTDJfX0d0USIsImNvbmZpZ1VybCI6Imh0dHBzOi8vYXBpLmJyYWludHJlZWdhdGV3YXkuY29tOjQ0My9tZXJjaGFudHMvcjQzcjZoOTRnd3N6cXdoeC9jbGllbnRfYXBpL3YxL2NvbmZpZ3VyYXRpb24iLCJtZXJjaGFudEFjY291bnRJZCI6IlJvZ2lhbmlJbmNfaW5zdGFudCIsImdyYXBoUUwiOnsidXJsIjoiaHR0cHM6Ly9wYXltZW50cy5icmFpbnRyZWUtYXBpLmNvbS9ncmFwaHFsIiwiZGF0ZSI6IjIwMTgtMDUtMDgiLCJmZWF0dXJlcyI6WyJ0b2tlbml6ZV9jcmVkaXRfY2FyZHMiXX0sImNsaWVudEFwaVVybCI6Imh0dHBzOi8vYXBpLmJyYWludHJlZWdhdGV3YXkuY29tOjQ0My9tZXJjaGFudHMvcjQzcjZoOTRnd3N6cXdoeC9jbGllbnRfYXBpIiwiZW52aXJvbm1lbnQiOiJwcm9kdWN0aW9uIiwibWVyY2hhbnRJZCI6InI0M3I2aDk0Z3dzenF3aHgiLCJhc3NldHNVcmwiOiJodHRwczovL2Fzc2V0cy5icmFpbnRyZWVnYXRld2F5LmNvbSIsImF1dGhVcmwiOiJodHRwczovL2F1dGgudmVubW8uY29tIiwidmVubW8iOiJvZmYiLCJjaGFsbGVuZ2VzIjpbImN2diIsInBvc3RhbF9jb2RlIl0sInRocmVlRFNlY3VyZUVuYWJsZWQiOmZhbHNlLCJhbmFseXRpY3MiOnsidXJsIjoiaHR0cHM6Ly9jbGllbnQtYW5hbHl0aWNzLmJyYWludHJlZWdhdGV3YXkuY29tL3I0M3I2aDk0Z3dzenF3aHgifSwicGF5cGFsRW5hYmxlZCI6dHJ1ZSwicGF5cGFsIjp7ImJpbGxpbmdBZ3JlZW1lbnRzRW5hYmxlZCI6dHJ1ZSwiZW52aXJvbm1lbnROb05ldHdvcmsiOmZhbHNlLCJ1bnZldHRlZE1lcmNoYW50IjpmYWxzZSwiYWxsb3dIdHRwIjpmYWxzZSwiZGlzcGxheU5hbWUiOiJSb2dpYW5pIEluYyIsImNsaWVudElkIjoiQVNSWWN3T0xSbUoxNzV5QTlnS1QzbTZkMnExU05MNXVReFhBNjQ1Vi13REx2U0w5UF9HU3dzR2oxaE04VEM1V0s0bzFxRl93RUdXUnNpeTkiLCJiYXNlVXJsIjoiaHR0cHM6Ly9hc3NldHMuYnJhaW50cmVlZ2F0ZXdheS5jb20iLCJhc3NldHNVcmwiOiJodHRwczovL2NoZWNrb3V0LnBheXBhbC5jb20iLCJkaXJlY3RCYXNlVXJsIjpudWxsLCJlbnZpcm9ubWVudCI6ImxpdmUiLCJicmFpbnRyZWVDbGllbnRJZCI6IkFSS3JZUkRoM0FHWER6VzdzT18zYlNrcS1VMUM3SEdfdVdOQy16NTdMallTRE5VT1NhT3RJYTlxNlZwVyIsIm1lcmNoYW50QWNjb3VudElkIjoiUm9naWFuaUluY19pbnN0YW50IiwiY3VycmVuY3lJc29Db2RlIjoiVVNEIn19","returnUrl":null,"skipRedirectConfirmationAlert":false}

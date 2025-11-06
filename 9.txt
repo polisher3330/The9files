@@ -1,0 +1,113 @@
+import requests
+import json
+
+url = "https://payments.bigcommerce.com/api/public/v1/orders/payments"
+
+payload = {
+  "customer": {
+    "customer_group": {
+      "name": "  Retail"
+    },
+    "geo_ip_country_code": "KE",
+    "session_token": "99832aab38918ce835d0574a753051ca922d93a7"
+  },
+  "notify_url": "https://internalapi-204629.mybigcommerce.com/internalapi/v1/checkout/order/27816/payment",
+  "order": {
+    "billing_address": {
+      "city": "Nairobi",
+      "country_code": "KE",
+      "country": "Kenya",
+      "first_name": "Pala",
+      "last_name": "Kolo",
+      "phone": "0723203194",
+      "street_1": "Waiyaki way",
+      "email": "popp@gmail.com"
+    },
+    "coupons": [],
+    "currency": "USD",
+    "id": "27816",
+    "items": [
+      {
+        "code": "98301c97-16b9-4220-ae68-6ee772f1e3ab",
+        "name": "$5.00 Gift Certificate",
+        "price": 500,
+        "unit_price": 500,
+        "quantity": 1
+      }
+    ],
+    "shipping": [],
+    "shipping_address": {},
+    "token": "c2307c0d53276968ecd9b9f2a12cd658",
+    "totals": {
+      "grand_total": 500,
+      "handling": 0,
+      "shipping": 0,
+      "subtotal": 500,
+      "tax": 0
+    }
+  },
+  "payment": {
+    "device_info": "{\"correlation_id\":\"b1cf23c9-08c6-4c5b-91a0-6267fe9c\"}",
+    "gateway": "braintree",
+    "notify_url": "https://internalapi-204629.mybigcommerce.com/internalapi/v1/checkout/order/27816/payment",
+    "vault_payment_instrument": False,
+    "method": "credit-card",
+    "credit_card_token": {
+      "token": "tokencc_bh_k79hdb_htrwwv_9qt294_vf7fdr_f23"
+    }
+  },
+  "store": {
+    "hash": "21357",
+    "id": "204629",
+    "name": "Rogiani Inc"
+  }
+}
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'Accept': "application/json",
+  'Content-Type': "application/json",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'sec-ch-ua-mobile': "?1",
+  'Authorization': "JWT eyJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjI0MjU1ODAsIm5iZiI6MTc2MjQyMTk4MCwiaXNzIjoicGF5bWVudHMuYmlnY29tbWVyY2UuY29tIiwic3ViIjoyMDQ2MjksImp0aSI6ImU1MmE2ZjRiLWMxYzYtNGY0ZC1hNzk0LWRhYTVmNjkxZTlkMyIsImlhdCI6MTc2MjQyMTk4MCwiZGF0YSI6eyJzdG9yZV9pZCI6IjIwNDYyOSIsIm9yZGVyX2lkIjoiMjc4MTYiLCJhbW91bnQiOjUwMCwiY3VycmVuY3kiOiJVU0QiLCJzdG9yZV91cmwiOiJodHRwczovL3JvZ2lhbmkuY29tIiwiZm9ybV9pZCI6InVua25vd24iLCJwYXltZW50X2NvbnRleHQiOiJjaGVja291dCIsInBheW1lbnRfdHlwZSI6ImVjb21tZXJjZSJ9fQ.pFbTjK7haFGoub1tC-B8iEMVGjIF_Zrl-i4DwxF5V58",
+  'sec-ch-ua-platform': "\"Android\"",
+  'Origin': "https://rogiani.com",
+  'Sec-Fetch-Site': "cross-site",
+  'Sec-Fetch-Mode': "cors",
+  'Sec-Fetch-Dest': "empty",
+  'Referer': "https://rogiani.com/",
+  'Accept-Language': "en-GB,en-US;q=0.9,en;q=0.8"
+}
+
+response = requests.post(url, data=json.dumps(payload), headers=headers)
+
+print(response.text)
+
+
+
+response
+
+
+
+HTTP/1.1 400 Bad Request
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+access-control-allow-origin: *
+access-control-allow-methods: GET, POST, PUT, PATCH, DELETE, OPTIONS
+access-control-expose-headers: 
+access-control-max-age: 1728000
+x-frame-options: SAMEORIGIN
+x-xss-protection: 0
+x-content-type-options: nosniff
+x-download-options: noopen
+x-permitted-cross-domain-policies: none
+referrer-policy: strict-origin-when-cross-origin
+cache-control: no-cache
+x-request-id: f853890b94e658d2c9d6a158ce94e4e1
+x-runtime: 1.054431
+vary: Accept, Origin
+x-envoy-upstream-service-time: 1056
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+{"status":"error","three_ds_result":{"acs_url":null,"payer_auth_request":null,"merchant_data":null,"callback_url":null},"provider_data":{},"errors":[{"code":"incorrect_zip","message":"Your billing address couldn't be verified. Please check your billing address details and try again."}]}

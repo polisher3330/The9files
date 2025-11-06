@@ -1,0 +1,60 @@
+import requests
+
+url = "https://rogiani.com/api/storefront/cart"
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'stencil-config': "{}",
+  'x-xsrf-token': ", 7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f",
+  'sec-ch-ua-mobile': "?1",
+  'x-sf-csrf-token': "ea717c36-0d44-4444-91fb-47fe6b637546",
+  'content-type': "application/x-www-form-urlencoded; charset=UTF-8",
+  'x-requested-with': "XMLHttpRequest",
+  'stencil-options': "{}",
+  'sec-ch-ua-platform': "\"Android\"",
+  'sec-fetch-site': "same-origin",
+  'sec-fetch-mode': "cors",
+  'sec-fetch-dest': "empty",
+  'referer': "https://rogiani.com/cart.php",
+  'accept-language': "en-GB,en-US;q=0.9,en;q=0.8",
+  'Cookie': "SF-CSRF-TOKEN=ea717c36-0d44-4444-91fb-47fe6b637546; fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; __cf_bm=dPqG1n08cGP.vZcIcqjIFYu1WOrbF73cWmkZGdm5U9E-1762421807-1.0.1.1-cEmfoqR.Pt_nhxfdX6DpeR7iA89A5Cf5mImJ8TJnAdTVyJWQgDBj9tWZvFlTJikfueRBCLYaHd2WUl5KmGQK31iF0Ogf21T2ezGgP.H.mrQ; XSRF-TOKEN=7d3c3790ebbb5803043b2e17bc413c2c09990f55962b6dd7e824a2e6a30f4c2f; STORE_VISITOR=1; __kla_id=eyJjaWQiOiJNVFZqT1dNMFptWXRNRGMxTWkwMFpqazBMV0l4TUdJdE1EQmhORGt3T1dRMk5UWTMifQ==; _fbp=fb.1.1762421817428.947237392280356492; Shopper-Pref=A9BA21685B4AA4D90E37B3A940FABA2DB9366BFF-1763026696046-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D"
+}
+
+response = requests.get(url, headers=headers)
+
+print(response.text)
+
+
+
+
+response
+
+
+
+HTTP/2 200
+date: Thu, 06 Nov 2025 09:38:21 GMT
+content-type: application/json
+content-encoding: br
+cache-control: no-store, no-cache, must-revalidate
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+set-cookie: fornax_anonymousId=8cd1e1d8-231a-45c2-ac94-470ef475c7f9; Expires=Sat, 06 Nov 2027 09:38:20 GMT; Path=/; Secure; SameSite=None
+set-cookie: athena_short_visit_id=88340148-da88-4fb4-bb2a-b452b6d8c880:1762421806; Expires=Thu, 06 Nov 2025 10:08:20 GMT; Path=/; Secure; HttpOnly; SameSite=None
+set-cookie: Shopper-Pref=D644DA9B3DAD0497C5BEE83E8C395613D46B1681-1763026701005-x%7B%22cur%22%3A%22USD%22%2C%22funcConsent%22%3Atrue%7D; Expires=Thu, 13 Nov 2025 09:38:21 GMT; Path=/; Secure; HttpOnly
+set-cookie: SHOP_SESSION_TOKEN=1fde182a-90e7-4361-8eed-4eda9b4a056e; Expires=Thu, 13 Nov 2025 09:38:21 GMT; Path=/; Secure; HttpOnly; SameSite=None
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+pragma: no-cache
+x-request-id: 45c92c77c54e67cf8c0be921ff64973d
+strict-transport-security: max-age=0
+cf-cache-status: DYNAMIC
+report-to: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=TPlgPNMnwJAGUVVsw0d9UIsVXApl59LdNQG589adBh1OjQVwHosKUkBB4Rspo%2BLff1dKegQe%2FT6d0RDl1x8nAEnVCjmar0iZRN1z98JF4DoHhHAhJ4D3Oit29N2R"}],"group":"cf-nel","max_age":604800}
+report-to: {"endpoints":[{"url":"https:\/\/csp-reporting.cloudflare.com\/cdn-cgi\/script_monitor\/report?m=XWwW4j7Vu3JckT83hpPGDB1gNpNeh3hssNDrpNMO7ZQ-1762421901-1.0.1.1-zc5ITFwg.xGqQRw6qNGCIjtLqJB2.qSRXjBHRNbwP.lhL1clyFPKEFmxrLTL6sbKKBg.WGUSU5MOOxHS2fExeAvokx3AumRLMr_lMmI1LHRFpQfeyE8Jst0bO53Qn.QT8gD.S8Uzd.0HTGnPCwyzl.CkzmKScrM5j52FnyJyeeQ"}],"group":"cf-csp-endpoint","max_age":86400}
+nel: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+content-security-policy-report-only: script-src 'none'; connect-src 'none'; report-uri https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=XWwW4j7Vu3JckT83hpPGDB1gNpNeh3hssNDrpNMO7ZQ-1762421901-1.0.1.1-zc5ITFwg.xGqQRw6qNGCIjtLqJB2.qSRXjBHRNbwP.lhL1clyFPKEFmxrLTL6sbKKBg.WGUSU5MOOxHS2fExeAvokx3AumRLMr_lMmI1LHRFpQfeyE8Jst0bO53Qn.QT8gD.S8Uzd.0HTGnPCwyzl.CkzmKScrM5j52FnyJyeeQ; report-to cf-csp-endpoint
+bc-ray: 1
+server: cloudflare
+cf-ray: 99a39e0ee802517e-JNB
+alt-svc: h3=":443"; ma=86400
+
+[{"id":"33db5dba-e490-457b-8114-58824d01dfec","customerId":0,"email":"","currency":{"name":"Default Currency","code":"USD","symbol":"$","decimalPlaces":2},"isTaxIncluded":false,"baseAmount":5,"discountAmount":0,"cartAmount":5,"coupons":[],"discounts":[{"id":"98301c97-16b9-4220-ae68-6ee772f1e3ab","discountedAmount":0}],"lineItems":{"physicalItems":[],"digitalItems":[],"giftCertificates":[{"id":"98301c97-16b9-4220-ae68-6ee772f1e3ab","name":"$5.00 Gift Certificate","theme":"General","amount":5,"taxable":false,"sender":{"name":"Pola","email":"amkush068@gmail.com"},"recipient":{"name":"Pola","email":"amkush068@gmail.com"},"message":"","type":"giftCertificate"}],"customItems":[]},"createdTime":"2025-11-06T09:38:13+00:00","updatedTime":"2025-11-06T09:38:13+00:00","locale":"en","version":1}]

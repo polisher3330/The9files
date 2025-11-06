@@ -1,0 +1,80 @@
+import requests
+import json
+
+url = "https://payments.braintree-api.com/graphql"
+
+payload = {
+  "clientSdkMetadata": {
+    "source": "client",
+    "integration": "custom",
+    "sessionId": "b1cf23c9-08c6-4c5b-91a0-6267fe9c7972"
+  },
+  "query": "mutation TokenizeCreditCard($input: TokenizeCreditCardInput!) {   tokenizeCreditCard(input: $input) {     token     creditCard {       bin       brandCode       last4       cardholderName       expirationMonth      expirationYear      binData {         prepaid         healthcare         debit         durbinRegulated         commercial         payroll         issuingBank         countryOfIssuance         productId         business         consumer         purchase         corporate       }     }   } }",
+  "variables": {
+    "input": {
+      "creditCard": {
+        "number": "4295442080954878",
+        "expirationMonth": "08",
+        "expirationYear": "2029",
+        "cvv": "253",
+        "cardholderName": "popa",
+        "billingAddress": {
+          "countryName": "Kenya",
+          "postalCode": "",
+          "streetAddress": "Waiyaki way"
+        }
+      },
+      "options": {
+        "validate": False
+      }
+    }
+  },
+  "operationName": "TokenizeCreditCard"
+}
+
+headers = {
+  'User-Agent': "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.0.0 Mobile Safari/537.36",
+  'Content-Type': "application/json",
+  'sec-ch-ua': "\"Not)A;Brand\";v=\"24\", \"Chromium\";v=\"116\"",
+  'sec-ch-ua-mobile': "?1",
+  'authorization': "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJFUzI1NiIsImtpZCI6IjIwMTgwNDI2MTYtcHJvZHVjdGlvbiIsImlzcyI6Imh0dHBzOi8vYXBpLmJyYWludHJlZWdhdGV3YXkuY29tIn0.eyJleHAiOjE3NjI1MDc3MzYsImp0aSI6IjZjOTcxN2Q4LThlYmItNGM5My1hMmFiLTRhODZkOTIyMzk4MiIsInN1YiI6InI0M3I2aDk0Z3dzenF3aHgiLCJpc3MiOiJodHRwczovL2FwaS5icmFpbnRyZWVnYXRld2F5LmNvbSIsIm1lcmNoYW50Ijp7InB1YmxpY19pZCI6InI0M3I2aDk0Z3dzenF3aHgiLCJ2ZXJpZnlfY2FyZF9ieV9kZWZhdWx0IjpmYWxzZSwidmVyaWZ5X3dhbGxldF9ieV9kZWZhdWx0IjpmYWxzZX0sInJpZ2h0cyI6WyJtYW5hZ2VfdmF1bHQiXSwiYXVkIjpbInJvZ2lhbmkuY29tIl0sInNjb3BlIjpbIkJyYWludHJlZTpWYXVsdCIsIkJyYWludHJlZTpDbGllbnRTREsiXSwib3B0aW9ucyI6eyJtZXJjaGFudF9hY2NvdW50X2lkIjoiUm9naWFuaUluY19pbnN0YW50IiwicGF5cGFsX2NsaWVudF9pZCI6IkFTUlljd09MUm1KMTc1eUE5Z0tUM202ZDJxMVNOTDV1UXhYQTY0NVYtd0RMdlNMOVBfR1N3c0dqMWhNOFRDNVdLNG8xcUZfd0VHV1JzaXk5In19.J2_J6Qd1p0zdICiOoiqVaObdK3MKrqTNUfNyhETIu9Ou37Kdj1ayIm7Mmilb969HTmy_N_uNAlbpc0bL2__GtQ",
+  'braintree-version': "2018-05-10",
+  'sec-ch-ua-platform': "\"Android\"",
+  'origin': "https://assets.braintreegateway.com",
+  'sec-fetch-site': "cross-site",
+  'sec-fetch-mode': "cors",
+  'sec-fetch-dest': "empty",
+  'referer': "https://assets.braintreegateway.com/",
+  'accept-language': "en-GB,en-US;q=0.9,en;q=0.8"
+}
+
+response = requests.post(url, data=json.dumps(payload), headers=headers)
+
+print(response.text)
+
+
+
+response
+
+
+
+HTTP/2 200
+date: Thu, 06 Nov 2025 09:39:43 GMT
+content-type: application/json
+content-length: 389
+server: cloudflare
+vary: Braintree-Version, Accept-Encoding
+access-control-allow-origin: https://assets.braintreegateway.com
+braintree-version: 2016-10-07
+cache-control: no-cache, no-store
+pragma: no-cache
+content-encoding: gzip
+strict-transport-security: max-age=63072000; includeSubdomains; preload
+x-frame-options: DENY
+x-content-type-options: nosniff
+paypal-debug-id: d6c7c97565ca6
+cf-cache-status: DYNAMIC
+set-cookie: __cf_bm=6jQqkrS_lAagJN_5NNWj0iUdn45m6AfkOnSh3LX2olk-1762421983.3542366-1.0.1.1-vp4kFO.DgB9sIeW1lMElnOi4hUuL11Go6hOpQt.b8Tt.6cOkZoYFgEDQBbrFCMWdnPYik7glbqsPL7jm15VL.agi2ZmR.EShGGsoWqbDGRDsO0K20VtVQSLjoywqaBkd; HttpOnly; Secure; Path=/; Domain=braintree-api.com; Expires=Thu, 06 Nov 2025 10:09:43 GMT
+cf-ray: 99a3a013fa89aa15-JNB
+
+{"data":{"tokenizeCreditCard":{"token":"tokencc_bh_k79hdb_htrwwv_9qt294_vf7fdr_f23","creditCard":{"bin":"429544","brandCode":"VISA","last4":"4878","cardholderName":"popa","expirationMonth":"08","expirationYear":"2029","binData":{"prepaid":"NO","healthcare":"NO","debit":"YES","durbinRegulated":"NO","commercial":"UNKNOWN","payroll":"NO","issuingBank":"GREEN DOT BANK DBA BONNEVILLE BANK","countryOfIssuance":"USA","productId":"F","business":"UNKNOWN","consumer":"YES","purchase":"UNKNOWN","corporate":"UNKNOWN"}}}},"extensions":{"requestId":"91317499-636e-4417-b0d8-b01261b90133"}}
